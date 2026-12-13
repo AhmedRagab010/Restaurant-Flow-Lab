@@ -1,6 +1,6 @@
 # Restaurant Flow Lab
 
-Live simulation: https://ahmedragab010.github.io/Simulation_Project/
+Live simulation: https://ahmedragab010.github.io/Restaurant-Flow-Lab/
 
 This is a discrete-event simulation of restaurant dine-in, pickup, and delivery operations. Each run averages 1–100 independent shifts and reports average waits, service outcomes, and queue length. The full editable React source is in `Restaurant-Flow-Lab-React.zip`.
 
